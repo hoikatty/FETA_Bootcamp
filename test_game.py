@@ -1,6 +1,6 @@
 import os
 import pygame
-import simulation.py as game  # Replace 'whack_a_mole' with your actual filename (without .py)
+import simulation.py as game
 
 
 def setup_headless_pygame():
